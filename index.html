@@ -1,0 +1,98 @@
+```html
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>EFS Hands-on Demo - Neeraj Kholiya</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+      body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(135deg, #4f46e5, #0ea5e9, #06b6d4);
+        background-size: 600% 600%;
+        animation: bgGradient 15s ease infinite;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        color: #f8fafc;
+      }
+      @keyframes bgGradient {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+      }
+      .card {
+        background: rgba(255,255,255,0.9);
+        color: #0f172a;
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+        max-width: 700px;
+        text-align: center;
+        animation: fadeIn 2s ease;
+      }
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      h1 {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+        background: linear-gradient(90deg,#4f46e5,#0ea5e9);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .by {
+        font-size: 1.1rem;
+        color: #334155;
+        margin-bottom: 20px;
+      }
+      .timestamp {
+        font-size: 1rem;
+        margin-top: 15px;
+        color: #475569;
+      }
+      .footer {
+        margin-top: 30px;
+        font-size: 0.9rem;
+        color: #64748b;
+        animation: pulse 2s infinite;
+      }
+      @keyframes pulse {
+        0% { opacity: 1; }
+        50% { opacity: 0.5; }
+        100% { opacity: 1; }
+      }
+      .button {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 12px 24px;
+        border-radius: 30px;
+        background: linear-gradient(90deg,#06b6d4,#0ea5e9,#4f46e5);
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+        transition: transform 0.3s;
+      }
+      .button:hover {
+        transform: scale(1.05);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>Hello from Neeraj Kholiya</h1>
+      <p class="by">This creative page is stored on Amazon EFS and served by an EC2 instance.</p>
+      <a href="#" class="button">Explore More</a>
+      <div class="timestamp">
+        Timestamp: <script>document.write(new Date().toLocaleString());</script>
+      </div>
+      <div class="footer">Created with ♥ for AWS Hands-on</div>
+    </div>
+  </body>
+</html>
+```
